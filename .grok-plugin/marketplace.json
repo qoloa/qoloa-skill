@@ -1,0 +1,16 @@
+{
+  "name": "qoloa",
+  "description": "Portable MIT product copy & voice skill for AI agents. Unpack RLVR spec-speak, enforce LANGUAGE.md, and patch copy losslessly.",
+  "owner": {
+    "name": "Qoloa",
+    "url": "https://qoloa.ai"
+  },
+  "plugins": [
+    {
+      "name": "qoloa",
+      "description": "Product copy & voice mode: read LANGUAGE.md and code truth, unpack 2026 RLVR compression, verify deterministically, and patch losslessly.",
+      "source": "./skills",
+      "category": "productivity"
+    }
+  ]
+}

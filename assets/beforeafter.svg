@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="384" viewBox="0 0 880 384" fill="none" role="img" aria-label="Before and after product copy comparison for a webhook replay SaaS hero screen.">
+  <rect x="0.5" y="0.5" width="879" height="383" rx="14" fill="#FFFFFF" stroke="#E4E7EC"/>
+
+  <!-- Header -->
+  <text x="32" y="40" fill="#1C1D1F" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">SaaS landing hero · held-out case saas_landing_en</text>
+  <text x="848" y="40" text-anchor="end" fill="#5A606B" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5">h1 ≤ 64 · sub ≤ 145 · cta ≤ 24</text>
+  <line x1="32" y1="56" x2="848" y2="56" stroke="#E4E7EC"/>
+
+  <!-- Left panel: Before -->
+  <rect x="32" y="76" width="396" height="276" rx="10" fill="#F8F9FA" stroke="#E4E7EC"/>
+  <text x="52" y="102" fill="#5A606B" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.04em">WITHOUT QOLOA · 3 BASELINE SIGNALS</text>
+
+  <text x="52" y="136" fill="#1C1D1F" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Webhook retry alert latency</text>
+  <text x="52" y="158" fill="#1C1D1F" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">threshold replay</text>
+
+  <text x="52" y="188" fill="#474D57" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">The webhook handler silently swallows failed</text>
+  <text x="52" y="206" fill="#474D57" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Stripe events — dropping raw headers, request</text>
+  <text x="52" y="224" fill="#474D57" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">payloads, and 5xx status codes — while retry</text>
+  <text x="52" y="242" fill="#474D57" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">drift punishes billing.</text>
+
+  <rect x="52" y="260" width="172" height="32" rx="6" fill="#E4E7EC"/>
+  <text x="138" y="280" text-anchor="middle" fill="#1C1D1F" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Action failed webhooks</text>
+
+  <text x="52" y="318" fill="#5A606B" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5">stacked noun compound · inanimate-subject verb</text>
+  <text x="52" y="335" fill="#5A606B" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5">slot-char-budget (156/145) · denominal CTA</text>
+
+  <!-- Right panel: After -->
+  <rect x="452" y="76" width="396" height="276" rx="10" fill="#FFFFFF" stroke="#1C1D1F" stroke-width="1.5"/>
+  <text x="472" y="102" fill="#1C1D1F" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.04em">WITH QOLOA · 0 SIGNALS · FITS BUDGET</text>
+
+  <text x="472" y="136" fill="#1C1D1F" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Replay failed Stripe and Shopify</text>
+  <text x="472" y="158" fill="#1C1D1F" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">webhooks in one click.</text>
+
+  <text x="472" y="188" fill="#474D57" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Inspect raw headers, payloads, and 5xx codes</text>
+  <text x="472" y="206" fill="#474D57" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">from a 30-day archive. Replay one event or a</text>
+  <text x="472" y="224" fill="#474D57" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">batch. 50,000 events/mo free, no card.</text>
+
+  <rect x="472" y="260" width="172" height="32" rx="6" fill="#1C1D1F"/>
+  <text x="558" y="280" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Replay failed events</text>
+
+  <text x="472" y="318" fill="#1C1D1F" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5">h1: 55/64 · sub: 129/145 · cta: 20/24</text>
+  <text x="472" y="335" fill="#5A606B" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5">verified locally via qoloa_verify_rewrite ($0)</text>
+</svg>

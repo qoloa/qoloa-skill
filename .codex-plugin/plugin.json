@@ -1,0 +1,30 @@
+{
+  "name": "qoloa",
+  "version": "1.0.0",
+  "description": "Product copy & voice mode for AI agents. Ground copy in LANGUAGE.md and code truth, unpack 2026 RLVR compression, verify deterministically, and patch losslessly.",
+  "author": {
+    "name": "Qoloa",
+    "url": "https://qoloa.ai"
+  },
+  "homepage": "https://github.com/qoloa/qoloa-skill",
+  "repository": "https://github.com/qoloa/qoloa-skill",
+  "license": "MIT",
+  "keywords": ["copywriting", "ux-writing", "language-md", "product-copy", "mcp"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Qoloa",
+    "shortDescription": "Product copy & voice mode",
+    "longDescription": "Read LANGUAGE.md and the real code path before touching a word. Unpack 2026 RLVR compression, enforce terminology and placeholder parity, verify with local MIT Qoloa tools, and escalate non-English or store checks to Qoloa Cloud MCP.",
+    "developerName": "Qoloa",
+    "category": "Productivity",
+    "capabilities": ["Instructions", "Skills"],
+    "websiteURL": "https://qoloa.ai",
+    "defaultPrompt": [
+      "Use Qoloa mode for this product copy edit.",
+      "Review this diff for copy truth, disclosures, and RLVR compression.",
+      "Audit the repository's user-facing copy and LANGUAGE.md consistency."
+    ],
+    "brandColor": "#1C1D1F",
+    "logo": "./assets/logo.svg"
+  }
+}

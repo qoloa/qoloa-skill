@@ -1,0 +1,20 @@
+name: qoloa
+version: 1.0.0
+description: Product copy & voice mode for Hermes Agent — always-on LANGUAGE.md & RLVR copy rules, bundled skills, and slash commands.
+author: Qoloa
+provides_commands:
+  - qoloa
+  - qoloa-lint
+  - qoloa-review
+  - qoloa-audit
+  - qoloa-voice
+  - qoloa-cloud-mcp
+  - qoloa-help
+provides_skills:
+  - qoloa
+  - qoloa-lint
+  - qoloa-review
+  - qoloa-audit
+  - qoloa-voice
+  - qoloa-cloud-mcp
+  - qoloa-help

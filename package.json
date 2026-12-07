@@ -1,0 +1,70 @@
+{
+  "name": "@qoloa/skill",
+  "version": "1.0.0",
+  "description": "Portable MIT product copy & voice skill for AI agents. Unpack stacked AI spec-speak, enforce LANGUAGE.md, and patch copy losslessly with Qoloa.",
+  "keywords": [
+    "qoloa",
+    "copywriting",
+    "ux-writing",
+    "product-copy",
+    "language-md",
+    "ai-skills",
+    "claude-code",
+    "codex",
+    "opencode",
+    "cursor",
+    "mcp"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Qoloa",
+    "url": "https://qoloa.ai"
+  },
+  "homepage": "https://github.com/qoloa/qoloa-skill",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qoloa/qoloa-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qoloa/qoloa-skill/issues"
+  },
+  "files": [
+    "AGENTS.md",
+    "INSTALL.md",
+    "README.md",
+    "LICENSE",
+    "skills/",
+    "commands/",
+    "docs/",
+    "examples/",
+    "assets/",
+    "i18n/",
+    ".agents/",
+    ".claude-plugin/",
+    ".clinerules/",
+    ".codex-plugin/",
+    ".cursor/",
+    ".devin-plugin/",
+    ".github/",
+    ".grok-plugin/",
+    ".kimi-plugin/",
+    ".kiro/",
+    ".opencode/",
+    ".qoder/",
+    ".qoder-plugin/",
+    ".windsurf/",
+    "gemini-extension.json",
+    "opencode.json",
+    "plugin.json",
+    "plugin.yaml"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "check:rules": "node scripts/check-rule-copies.js",
+    "check:versions": "node scripts/check-versions.js",
+    "check:boundary": "node scripts/check-open-core-boundary.js",
+    "test": "node scripts/check-rule-copies.js && node scripts/check-versions.js && node scripts/check-open-core-boundary.js && node --test tests/*.test.js"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "qoloa",
+  "interface": {
+    "displayName": "Qoloa"
+  },
+  "plugins": [
+    {
+      "name": "qoloa",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/qoloa/qoloa-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
